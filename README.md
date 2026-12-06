@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RiskScope
 
 **Unified risk dashboards for perpetuals and prediction markets on Solana.**
@@ -79,3 +80,7 @@ Full details — personas, metric definitions with formulas, alert rule set, dat
 ## Disclaimer
 
 Analytics only — not financial advice. The simulated venues, portfolios and account books are fictional demo data; prices stream live from Jupiter/Pyth and wallet audits hit real Solana mainnet RPC.
+=======
+# riskscope
+RiskScope: risk dashboards for Solana perps &amp; prediction markets
+>>>>>>> 35f8a2a388ddd8006fdd2703ed1bdb19759586c7bbbcfd6705c304cd2d1f35d1
